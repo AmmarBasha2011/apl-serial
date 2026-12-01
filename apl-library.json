@@ -1,0 +1,20 @@
+{
+  "name": "serial",
+  "package": "pyserial",
+  "version": "1.0.0",
+  "title": "مكتبة serial — المنفذ التسلسلي للغة APL",
+  "description": "المنفذ التسلسلي. كلمات عربية للغة APL تلف حزمة serial.",
+  "entry": "serial_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyserial"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "serial"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-serial"
+}
